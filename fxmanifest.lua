@@ -3,6 +3,7 @@ game 'gta5'
 lua54 'yes'
 
 name 'nd-pvp-bridge'
+author 'openlewa'
 description 'ND_Core bridge for the ND-PvP pack'
 version '1.0.0'
 
